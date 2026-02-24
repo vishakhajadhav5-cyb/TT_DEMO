@@ -1,5 +1,5 @@
-def add(a, b):
-    return a + b
+def multi(a, b):
+    return a * b
 
-print(add(5, 3))
+print(multi(5, 3))
 Print("data updated on 13 feb")
